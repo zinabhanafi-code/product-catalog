@@ -2,6 +2,7 @@
 import Header from './components/Header';
 import ProductCard from './components/ProductCard';
 import ProductList from './components/ProductList';
+import Footer from "./components/Footer";
 function App() {
   return (
     <div>
@@ -20,6 +21,7 @@ function App() {
         description="Smartphone with excellent camera"
       />
       <ProductList/>
+      <Footer/>
     </div>
   );
 }
