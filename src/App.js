@@ -1,6 +1,7 @@
 
 import Header from './components/Header';
 import ProductCard from './components/ProductCard';
+import ProductList from './components/ProductList';
 function App() {
   return (
     <div>
@@ -18,6 +19,7 @@ function App() {
         price={3000}
         description="Smartphone with excellent camera"
       />
+      <ProductList/>
     </div>
   );
 }
